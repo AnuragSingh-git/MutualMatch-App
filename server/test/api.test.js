@@ -16,8 +16,6 @@ const request = (url, options={}) => fetch(`${base}${url}`, { ...options, header
 before(async () => { await new Promise(resolve => server.once('listening', resolve)); base = `http://127.0.0.1:${server.address().port}`; const login=await fetch(`${base}/api/auth/login`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:'maya@example.com',password:'CoyDemo123!'})}); token=(await login.json()).token; });
 after(async () => { await new Promise(resolve => server.close(resolve)); await fs.rm(temp, {recursive:true,force:true}); });
 
-//test
-
 test('authentication protects private routes and dummy accounts are isolated', async () => {
   assert.equal((await fetch(`${base}/api/feed`)).status,401);
   assert.equal((await fetch(`${base}/feed`)).status,401);

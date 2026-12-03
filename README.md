@@ -4,7 +4,7 @@ A standalone, mobile-first Discover experience inspired by the Coy SDE Intern as
 
 **React + Vite** · **Node + Express** · **JSON or MongoDB** · **35 mock profiles**
 
-> An independent demo project. It does not use Coy's codes, services, or real user data.
+> An independent demo projects. It does not use Coy's codes, services, or real user data.
 
 ## Contents
 

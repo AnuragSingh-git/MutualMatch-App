@@ -15,7 +15,7 @@ const router = Router();
 const validCities = new Set(profiles.map(profile => profile.city));
 const validInterests = new Set(profiles.flatMap(profile => profile.interests));
 
-//discovery
+//discovery route
 
 router.get('/feed', requireAuth, async (req, res, next) => {
   try {

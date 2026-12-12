@@ -41,7 +41,7 @@ A standalone, mobile-first Discover experience inspired by the Coy SDE Intern as
 
 - **Part A:** Two Coy feature suggestions are included as clearly marked hypotheses; the README states they need validation because the live app was not explored for this submission.
 - **Part B:** The app has a blank Home tab and a mobile-first Discover tab with 35 complete mock profiles, drag swipes, desktop buttons, animations, feedback, persistent decisions, and a no-profiles-left state.
-- **Matching/privacy:** Ten seeded profiles carry incoming likes for the demo. A match is only returned after the signed-in profile likes one back. Feed responses omit incoming-like metadata, and matches contain only mutual likes.
+- **Matching/privacy:** Ten seeded profiles carry incoming likes for the demo. A match is only returned after the signed-in profile likes one back. Feed responses omit incoming like metadata, and matches contain only mutual likes.
 - **Safety:** Blocking hides a profile from that account's feed and matches. Reports require a selected reason, persist privately, and also block the profile. Block lists are isolated by demo account.
 - **Personalization:** City and interest filters are validated by the API, persisted per demo account, and applied before profiles are returned. Interests use an “any selected interest” match.
 - **Backend:** Express exposes `GET /feed`, `POST /swipe`, `GET /matches` (plus `/api` aliases), validates requests, and persists state in JSON or optional MongoDB storage.

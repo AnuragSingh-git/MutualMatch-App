@@ -39,7 +39,7 @@ A standalone, mobile-first Discover experience inspired by the Coy SDE Intern as
 
 ### Assessment coverage
 
-- **Part A:** Two Coy feature suggestions are included as clearly marked hypotheses; the README states they need validation because the live app was not explored for this submission.
+- **Part A:** Two Coy feature suggestions are included as clearly marked hypotheses; the README states they need validation because the live apps was not explored for this submission.
 - **Part B:** The app has a blank Home tab and a mobile first Discover tab with 35 complete mock profiles, drag swipes, desktop buttons, animations, feedback, persistent decisions, and a no-profiles-left state.
 - **Matching/privacy:** Ten seeded profiles carry incoming likes for the demo. A match is only returned after the signed-in profile likes one back. Feed responses omit incoming like metadata, and matches contain only mutual likes.
 - **Safety:** Blocking hides a profile from that account's feed and matches. Reports require a selected reason, persist privately, and also block the profile. Block lists are isolated by demo account.

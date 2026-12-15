@@ -114,7 +114,7 @@ Use the **Reset demo** control in the sidebar, or run `npm run reset`. This clea
 npm test
 ```
 
-Tests use Node's built-in test runner and an isolated temporary data file.
+Tests use Node built-in test runner and an isolated temporary data file.
 
 ## API
 

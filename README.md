@@ -50,7 +50,7 @@ A standalone, mobile-first Discover experience inspired by the Coy SDE Intern as
 
 ### 1. Privacy and safety controls
 
-The profile **Safety options** menu lets a user block someone or report them for inappropriate content, a suspected fake profile, harassment, or another concern. A report immediately blocks the profile as well. Blocked people disappear from Discover and Matches, and can be reviewed or unblocked later in the **Safety Center**. These actions are saved per account, and no reporting identity or one-sided incoming like is exposed through the API. This gives the assignment privacy promise a practical safety control and demonstrates backend validation, persistence, account isolation, and match cleanup. Reports are stored as demo data; there is no moderation queue or real Coy reporting service.
+The profile **Safety options** menu lets a user block someone or report them for inappropriate content, a suspected fake profile, harassment, or another concern. A report immediately blocks the profile as well. Blocked people disappear from Discover and Matches, and can be reviewed or unblocked later in the **Safety Center**. These actions are saved per account, and no reporting identity or one-sided incoming like is exposed through the API. This give the assignment privacy promise a practical safety control and demonstrates backend validation, persistence, account isolation, and match cleanup. Reports are stored as demo data; there is no moderation queue or real Coy reporting service.
 
 ### 2. Saved discovery preferences
 

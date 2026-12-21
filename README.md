@@ -230,7 +230,7 @@ coy-discover/
 
 These are product hypotheses based only on the assignment's described flows. I did not access Coy or complete its OTP, add-crush, email-verification, invite-link, or extra-slots journeys. Validate these ideas against the live product before presenting them as observations.
 
-1. **A clear, private “crush status” timeline.** Let a user see whether a crush invitation is drafted, delivered, opened, or awaiting a response, with plain-language guidance on what the other person can and cannot see. The assignment mentions several steps (adding a crush, email verification, invite link) where users may wonder whether a private action has become visible. A status timeline could reduce uncertainty and support requests while preserving Coy's core privacy promise.
+1. **A clear, private “crush status” timeline.** Let a user see whether a crush invitation is drafted, delivered, opened, or awaiting a response, with plain language guidance on what the other person can and cannot see. The assignment mentions several steps (adding a crush, email verification, invite link) where users may wonder whether a private action has become visible. A status timeline could reduce uncertainty and support requests while preserving Coy's core privacy promise.
 2. **A thoughtful invite follow-up and recovery flow.** Let users safely resend or copy an invite, correct a typo, and understand what happens when a recipient has not joined, without revealing who added them. The invite and extra-slot flow suggest that invitations are an important growth path; clear recovery could reduce abandoned invitations and accidental duplicate sends. Validate this against actual friction and ensure invite handling never exposes a sender without consent.
 
 ## Publish to GitHub

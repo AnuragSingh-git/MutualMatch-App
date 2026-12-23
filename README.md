@@ -33,7 +33,7 @@ A standalone, mobile-first Discover experience inspired by the Coy SDE Intern as
 - Undo the most recent swipe for the signed-in account.
 - Report or block a profile from Discover or a matched profile; manage blocks in Safety Center.
 - Seeded incoming likes can only be revealed by a reciprocal like. Incoming likes are never sent in the feed or exposed by a separate API.
-- Matches view, mutual-match modal, empty states, recoverable API errors and reset-demo control.
+- Matches view, mutual-match modal, empty state, recoverable API errors and reset-demo control.
 - Open any mutual match to view their full profile, bio, city and interests.
 - API input validation and automated tests for privacy, mutual matches, persistence behavior and invalid requests.
 

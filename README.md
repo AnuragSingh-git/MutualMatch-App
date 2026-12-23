@@ -54,7 +54,7 @@ The profile **Safety options** menu lets a user block someone or report them for
 
 ### 2. Saved discovery preferences
 
-Each demo account can filter Discover by city and up to three interests. These preferences persist across reloads and are applied by the backend, while each account's choices remain isolated. Interest selections use “match any”; if no profile meets the saved filters, the empty state offers a clear path to preferences. This adds useful control for people with different location and interest priorities, and demonstrates validated, persisted user-specific product settings.
+Each demo account can filter Discover by city and up to three interests. These preferences persist across reloads and are applied by the backend, while each account's choices remain isolated. Interest selections use “match any”; if no profile meets the saved filters, the empty state offers a clear path to preferences. This adds useful control for people with different location and interest priorities, and demonstrates validated, persisted user specific product settings.
 
 Matched-profile details and **Undo last swipe** remain as smaller usability additions. Undoing a like removes the match that depended on it.
 
